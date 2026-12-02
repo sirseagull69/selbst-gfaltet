@@ -89,4 +89,5 @@ Das ist das origami-Hausdesign für alles, was wir rausgeben: gedruckt, als PDF 
 - Verschickt wird nur bei neuen Artikeln.
 - Vorlage für die Bestätigungs-Mail: `mail/bestaetigung.html` (Platzhalter `{{ doubleoptin }}`), Bild `public/mail/ori-winkt.png`. Absender ist „Selbst gfaltet <fragen@selbstgfaltet.de>“ (seit 14.11.), nie die Gmail-Adresse.
 - Willkommens-Mail nach Bestätigung (Brevo „Finale Bestätigungs-E-Mail“): `mail/willkommen.html`, mit dem Link zum Startpaket (origami-Bauplan, exklusiv für Newsletter-Leser). KI-Check und Prüfstand bleiben frei.
+- Willkommensserie (Entwurf seit 02.12., wartet auf Nils): Mail 2 nach 3 Tagen `mail/willkommen-2-einstieg.html` (Einstieg Faltanleitung 02), Mail 3 nach 7 Tagen `mail/willkommen-3-frage.html` („Was willst du bauen?“, Antwort an fragen@). Zeiten, Betreffs und Einrichtung in `mail/willkommensserie.md`. Das ist die einzige Ausnahme von „nur bei neuen Artikeln“.
 - Weiterleitungen aus Brevo: nach Absenden `/newsletter/fast-geschafft`, nach Bestätigung `/newsletter/dabei` (nicht in der Sitemap).
